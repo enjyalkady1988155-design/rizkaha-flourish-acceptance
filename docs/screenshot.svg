@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Arial, Helvetica, sans-serif">
+<rect width="1200" height="675" fill="#FFF8F0"/>
+<rect x="0" y="0" width="1200" height="14" fill="#C2437A"/>
+<circle cx="1120" cy="70" r="120" fill="#C2437A" opacity="0.10"/>
+<circle cx="70" cy="640" r="90" fill="#C2437A" opacity="0.10"/>
+<text x="64" y="92" font-size="46" font-weight="bold" fill="#111111">Rizkaha / FLOURISH</text>
+<text x="64" y="134" font-size="24" fill="#444444">Owner-isolation acceptance pack — prove privacy before launch</text>
+<rect x="64" y="158" width="1072" height="430" rx="22" fill="#FFFFFF" stroke="#E8DCCB" stroke-width="2"/>
+<rect x="104" y="196" width="320" height="118" rx="16" fill="#FFF8F0" stroke="#C2437A" stroke-width="2"/>
+<text x="264.0" y="254" font-size="44" font-weight="bold" fill="#C2437A" text-anchor="middle">6 / 6</text>
+<text x="264.0" y="288" font-size="18" fill="#333333" text-anchor="middle">isolation tests passing</text><rect x="440" y="196" width="320" height="118" rx="16" fill="#FFF8F0" stroke="#C2437A" stroke-width="2"/>
+<text x="600.0" y="254" font-size="44" font-weight="bold" fill="#C2437A" text-anchor="middle">503</text>
+<text x="600.0" y="288" font-size="18" fill="#333333" text-anchor="middle">fail-closed, no fake save</text><rect x="776" y="196" width="320" height="118" rx="16" fill="#FFF8F0" stroke="#C2437A" stroke-width="2"/>
+<text x="936.0" y="254" font-size="44" font-weight="bold" fill="#C2437A" text-anchor="middle">0</text>
+<text x="936.0" y="288" font-size="18" fill="#333333" text-anchor="middle">cross-user leaks allowed</text><text x="104" y="378" font-size="23" fill="#222222">Owner save → re-auth → server read</text>
+<text x="1096" y="378" font-size="23" font-weight="bold" fill="#C2437A" text-anchor="end">PASS</text>
+<line x1="104" y1="396" x2="1096" y2="396" stroke="#EEE2D2" stroke-width="2"/><text x="104" y="424" font-size="23" fill="#222222">Cross-user read denied</text>
+<text x="1096" y="424" font-size="23" font-weight="bold" fill="#C2437A" text-anchor="end">PASS</text>
+<line x1="104" y1="442" x2="1096" y2="442" stroke="#EEE2D2" stroke-width="2"/><text x="104" y="470" font-size="23" fill="#222222">Cross-user write denied</text>
+<text x="1096" y="470" font-size="23" font-weight="bold" fill="#C2437A" text-anchor="end">PASS</text>
+<line x1="104" y1="488" x2="1096" y2="488" stroke="#EEE2D2" stroke-width="2"/><text x="104" y="516" font-size="23" fill="#222222">Anonymous read / write denied</text>
+<text x="1096" y="516" font-size="23" font-weight="bold" fill="#C2437A" text-anchor="end">PASS</text>
+<line x1="104" y1="534" x2="1096" y2="534" stroke="#EEE2D2" stroke-width="2"/><text x="104" y="562" font-size="23" fill="#222222">No admin credentials → fail closed (503)</text>
+<text x="1096" y="562" font-size="23" font-weight="bold" fill="#C2437A" text-anchor="end">PASS</text>
+<line x1="104" y1="580" x2="1096" y2="580" stroke="#EEE2D2" stroke-width="2"/>
+<rect x="64" y="612" width="330" height="36" rx="18" fill="#111111"/>
+<text x="229" y="637" font-size="18" font-weight="bold" fill="#FFF8F0" text-anchor="middle">Demo — synthetic data</text>
+<text x="1136" y="637" font-size="18" fill="#666666" text-anchor="end">Enjy Alkady — portfolio</text>
+</svg>
